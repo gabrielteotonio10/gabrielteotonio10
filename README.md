@@ -1,8 +1,10 @@
 <div align="center">
+  
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F3D6E,100:2F81F7&height=210&section=header&text=Gabriel%20Teot%C3%B4nio&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" alt="Gabriel Teotônio" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F3D6E,100:2F81F7&height=210&section=header&text=Gabriel%20Teot%C3%B4nio&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Dados%20%E2%80%A2%20Desenvolvimento%20%E2%80%A2%20Infraestrutura&descSize=18&descAlignY=57" alt="Gabriel Teotônio: Dados, Desenvolvimento e Infraestrutura" />
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+PUC+Minas;Dados+%7C+Desenvolvimento+%7C+Infraestrutura;Transformando+problemas+reais+em+solu%C3%A7%C3%B5es" alt="Estudante de Ciência da Computação na PUC Minas" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&height=50&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+PUC+Minas;Estagi%C3%A1rio+em+Dados%2C+Desenvolvimento+e+Infra;Sempre+aprendendo+e+construindo+solu%C3%A7%C3%B5es" alt="Estudante de Ciência da Computação na PUC Minas e estagiário em dados e desenvolvimento" />
+</div>
 
 </div>
 
@@ -33,11 +35,11 @@ Sou **Gabriel Teotônio de Castro Coelho Costa**, estudante de **Ciência da Com
 
 **Desenvolvimento web e mobile**
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,fastapi,maven,flutter,vitest" alt="React, Tailwind CSS, Vite, Node.js, FastAPI, Maven, Flutter e Vitest" />
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,maven,flutter" alt="React, Tailwind CSS, Vite, Node.js, FastAPI, Maven, Flutter e Vitest" />
 
 **Dados**
 
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,sklearn" alt="PostgreSQL, SQLite, Supabase e scikit-learn" />
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase" alt="PostgreSQL, SQLite, Supabase e scikit-learn" />
 
 <p>
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
@@ -48,14 +50,13 @@ Sou **Gabriel Teotônio de Castro Coelho Costa**, estudante de **Ciência da Com
 
 **Infraestrutura e ferramentas**
 
-<img src="https://skillicons.dev/icons?i=docker,linux,githubactions,vercel,netlify,git,github,vscode" alt="Docker, Linux, GitHub Actions, Vercel, Netlify, Git, GitHub e VS Code" />
+<img src="https://skillicons.dev/icons?i=docker,linux,githubactions,vercel,git,github,vscode" alt="Docker, Linux, GitHub Actions, Vercel, Netlify, Git, GitHub e VS Code" />
 
-## 📈 GitHub em números
+## 💻 Linguagens mais usadas
 
 <div align="center">
-
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=gabrielteotonio10&show_icons=true&locale=pt-br&theme=transparent&title_color=2F81F7&icon_color=2F81F7&text_color=8B949E&border_color=30363D" alt="Estatísticas do GitHub" />
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gabrielteotonio10&layout=compact&langs_count=8&hide=jupyter%20notebook,tex&locale=pt-br&theme=transparent&title_color=2F81F7&text_color=8B949E&border_color=30363D" alt="Linguagens mais usadas" />
+  <img width="650" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gabrielteotonio10&layout=compact&langs_count=8&card_width=500&hide=jupyter%20notebook,tex&hide_title=true&theme=transparent&text_color=8B949E&border_color=2F81F7&border_radius=12" alt="Linguagens mais usadas" />
+</div>
 
 </div>
 
